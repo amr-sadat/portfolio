@@ -24,7 +24,7 @@ export const homeContent: HomeContent = {
     name: profile.fullName,
     role: profile.role,
     thesis:
-      'I architect and ship resilient enterprise frontend systems—from national-scale border control and e-Visa platforms at IDEMIA Egypt to global electronics supply-chain workflows at SiliconExpert—focused on Clean Architecture, deterministic reactive state (Signals and RxJS), and render performance. I pair human-owned system design, specs, and code review with agentic tools like Claude Code, Devin AI, and OpenCode for faster, verifiable delivery.',
+      'Forward-thinking frontend engineer solving complex, high-impact challenges through innovation, strategic problem-solving, and continuous learning. I ship resilient Clean Architecture systems at SiliconExpert and IDEMIA Egypt, pairing human-owned design with AI-Augmented Engineering (Claude Code, Devin AI, OpenCode).',
     capabilityStrip: '7+ years · TypeScript, Angular (2–22) · AI-Augmented Engineering',
     availability: 'Open to select Senior & Staff Frontend roles · Egypt or Remote (UTC+2)',
     primaryCta: {

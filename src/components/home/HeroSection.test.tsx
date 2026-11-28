@@ -13,25 +13,22 @@ describe('HeroSection', () => {
     expect(heading.previousElementSibling).toBeNull();
   });
 
-  it('renders role anchor, systems thesis, capability strip, and availability status', () => {
+  it('renders role anchor with 7+ years badge and systems thesis without capability strip', () => {
     render(<HeroSection hero={homeContent.hero} hasCvPdf={false} />);
 
     expect(screen.getByText('Senior Frontend Engineer')).toBeInTheDocument();
+    expect(screen.getByText('7+ years')).toBeInTheDocument();
     expect(screen.getByText(/IDEMIA/i)).toBeInTheDocument();
     expect(screen.getByText(/SiliconExpert/i)).toBeInTheDocument();
     expect(
-      screen.getByText('7+ years · TypeScript, Angular (2–22) · AI-Augmented Engineering'),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText('Open to select Senior & Staff Frontend roles · Egypt or Remote (UTC+2)'),
-    ).toBeInTheDocument();
+      screen.queryByText('7+ years · TypeScript, Angular (2–22) · AI-Augmented Engineering'),
+    ).not.toBeInTheDocument();
   });
 
-  it('renders View Experience linking to #experience and omits Download CV when hasCvPdf is false', () => {
+  it('omits View Experience and omits Download CV when hasCvPdf is false', () => {
     render(<HeroSection hero={homeContent.hero} hasCvPdf={false} />);
 
-    const primaryCta = screen.getByRole('link', { name: 'View Experience' });
-    expect(primaryCta).toHaveAttribute('href', '#experience');
+    expect(screen.queryByRole('link', { name: 'View Experience' })).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: 'Download CV' })).not.toBeInTheDocument();
   });
 
