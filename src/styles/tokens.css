@@ -41,36 +41,43 @@
 :root {
   color-scheme: light;
 
-  /* Surfaces (Daylight Warm Paper) */
-  --color-bg: #faf8f5;
+  /* Surfaces (Pure White Sketch Paper) */
+  --color-bg: #ffffff;
   --color-stage-start: #ffffff;
-  --color-stage-end: #f6f3ee;
+  --color-stage-end: #f7f7f8;
   --color-surface-elevated: #ffffff;
-  --color-surface-header: rgba(250, 248, 245, 0.86);
-  --color-surface-sheet: #faf8f5;
+  --color-surface-header: rgba(255, 255, 255, 0.88);
+  --color-surface-sheet: #ffffff;
+  --color-surface-subtle: #f5f5f6;
 
-  /* Ink */
-  --color-ink-primary: #171514;
-  --color-ink-muted: #57514d;
+  /* Ink & Pencil (Black / Light-Black Graphite) */
+  --color-ink-primary: #141416;
+  --color-ink-muted: #52525b;
+  --color-pencil: #27272a;
+  --color-pencil-light: #71717a;
+
+  /* Grid Lines (Light-Black Graph Paper) */
+  --color-grid-minor: rgba(24, 24, 27, 0.075);
+  --color-grid-major: rgba(24, 24, 27, 0.145);
 
   /* Borders */
-  --color-border-subtle: rgba(23, 21, 20, 0.1);
-  --color-border-strong: rgba(23, 21, 20, 0.22);
+  --color-border-subtle: rgba(24, 24, 27, 0.13);
+  --color-border-strong: rgba(24, 24, 27, 0.24);
 
-  /* Kiln Copper Accent */
-  --color-accent-fill: #b83d14;
-  --color-accent-fill-hover: #9e320e;
-  --color-accent-fill-gradient: linear-gradient(180deg, #c74519 0%, #a83510 100%);
+  /* Blueprint Cobalt Accent */
+  --color-accent-fill: #2554e8;
+  --color-accent-fill-hover: #1d44c4;
+  --color-accent-fill-gradient: linear-gradient(180deg, #3160f0 0%, #1e48cf 100%);
   --color-accent-on-fill: #ffffff;
-  --color-accent-text: #a83510;
-  --color-accent-tint-bg: rgba(184, 61, 20, 0.1);
-  --color-accent-tint-ink: #942e0c;
-  --color-focus-ring: #b83d14;
+  --color-accent-text: #1f47c7;
+  --color-accent-tint-bg: rgba(37, 84, 232, 0.1);
+  --color-accent-tint-ink: #1d44c4;
+  --color-focus-ring: #2554e8;
 
   /* Secondary Neutral Action */
-  --color-secondary-bg: rgba(23, 21, 20, 0.045);
-  --color-secondary-bg-hover: rgba(23, 21, 20, 0.09);
-  --color-secondary-ink: #1f1c1a;
+  --color-secondary-bg: rgba(24, 24, 27, 0.045);
+  --color-secondary-bg-hover: rgba(24, 24, 27, 0.09);
+  --color-secondary-ink: #18181b;
 
   /* Semantic States (strictly for real system states) */
   --color-success-dot: #059669;
@@ -81,17 +88,19 @@
   --color-error-ink: #b91c1c;
   --color-error-bg: rgba(220, 38, 38, 0.1);
 
-  /* Depth (crisp architectural paper layering) */
-  --shadow-card: 0 1px 2px rgba(23, 21, 20, 0.06), 0 10px 28px -8px rgba(23, 21, 20, 0.08);
-  --shadow-stage: 0 1px 2px rgba(23, 21, 20, 0.05);
-  --shadow-header: 0 1px 0 rgba(23, 21, 20, 0.06);
+  /* Depth (crisp sketch-card paper layering) */
+  --shadow-card: 0 10px 26px -12px rgba(24, 24, 27, 0.16), 0 2px 6px rgba(24, 24, 27, 0.06);
+  --shadow-card-hover:
+    0 22px 42px -14px rgba(37, 84, 232, 0.22), 0 8px 18px -6px rgba(24, 24, 27, 0.12);
+  --shadow-stage: 0 1px 2px rgba(24, 24, 27, 0.05);
+  --shadow-header: 0 1px 0 rgba(24, 24, 27, 0.08);
   --surface-specular-highlight:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 3px rgba(23, 21, 20, 0.05);
+    inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 3px rgba(24, 24, 27, 0.05);
 
   /* Scrollbar */
-  --color-scrollbar-track: #faf8f5;
-  --color-scrollbar-thumb: rgba(23, 21, 20, 0.18);
-  --color-scrollbar-thumb-hover: rgba(23, 21, 20, 0.32);
+  --color-scrollbar-track: #ffffff;
+  --color-scrollbar-thumb: rgba(24, 24, 27, 0.18);
+  --color-scrollbar-thumb-hover: rgba(24, 24, 27, 0.34);
 
   /* Typography Families */
   --font-sans:
@@ -101,15 +110,17 @@
     'JetBrains Mono', 'JetBrains Mono Fallback', ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, monospace;
 
-  /* Type Role Scale */
-  --text-display: clamp(2.5rem, 5.5vw, 4.25rem);
-  --text-h1: clamp(2rem, 4vw, 3rem);
-  --text-h2: clamp(1.5rem, 2.6vw, 2rem);
+  /* Unified 5-Step Type Scale */
+  --text-display: clamp(2.75rem, 5.6vw, 4.35rem);
+  --text-h1: clamp(2.125rem, 4.2vw, 3.15rem);
+  --text-h2: clamp(1.625rem, 2.6vw, 2.05rem);
   --text-h3: 1.25rem;
-  --text-ui: 1rem;
-  --text-prose: 1.0625rem;
-  --text-mono: 0.875rem;
-  --text-mono-sm: 0.8125rem;
+  --text-body: 1.03125rem;
+  --text-meta: 0.875rem;
+  --text-ui: var(--text-body);
+  --text-prose: var(--text-body);
+  --text-mono: var(--text-meta);
+  --text-mono-sm: var(--text-meta);
 
   /* Subtle optical lift to prevent light-on-dark halation */
   --tracking-optical: 0.008em;

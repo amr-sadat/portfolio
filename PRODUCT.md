@@ -49,7 +49,7 @@ Systems-first frontend architecture proven on high-stakes production systems: th
 ## Evidence on Hand
 
 - Verified Experience (`src/content/experience.ts`):
-  - **SiliconExpert — P5 Platform**: Senior Front End Developer II (`Apr 2025 – Present`, current) and Senior Front End Developer I (`Jun 2022 – Mar 2025`).
+  - **SiliconExpert — P5 Platform**: Senior Front End Developer II (`Feb 2025 – Present`, current) and Senior Front End Developer I (`Jun 2022 – Jan 2025`).
   - **IDEMIA Egypt — Border Control, e-Visa & Immigration**: Senior Software Engineer (`May 2021 – May 2022`) and Junior Front End Developer (`Jul 2018 – Apr 2021`).
 - Personal Projects (`src/content/projects.ts`): `Ufuq` (In Progress), `angular-expert`, and `frontend-interview-prep`, all public at `github.com/amr-sadat`.
 - **Absent and must not be fabricated**: confidential metrics, testimonials, star counts, and `/cv.pdf` (deferred until `public/cv.pdf` is present). Do not invent unverified metrics or claims.
