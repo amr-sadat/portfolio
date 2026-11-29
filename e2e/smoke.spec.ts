@@ -106,13 +106,11 @@ test('home Hero and About pass layout and axe checks at desktop (1280px) and mob
     );
     expect(hasOverflow).toBe(false);
 
-    const viewExperienceCta = page.getByRole('link', { name: 'View Experience' });
-    await expect(viewExperienceCta).toBeVisible();
-    await expect(viewExperienceCta).toHaveAttribute('href', '#experience');
-    const ctaBox = await viewExperienceCta.boundingBox();
-    expect(ctaBox).not.toBeNull();
-    expect(ctaBox!.height).toBeGreaterThanOrEqual(44);
-
+    await expect(
+      page.getByRole('heading', { level: 1, name: 'Amr Sadat Abou Hegab' }),
+    ).toBeVisible();
+    await expect(page.getByText('7+ years', { exact: true })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'View Experience' })).toHaveCount(0);
     await expect(page.getByRole('link', { name: 'Download CV' })).toHaveCount(0);
 
     const axeResults = await new AxeBuilder({ page }).analyze();
