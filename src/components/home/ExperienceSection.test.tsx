@@ -34,10 +34,10 @@ describe('ExperienceSection', () => {
     expect(roleCards).toHaveLength(4);
 
     expect(within(roleCards[0]!).getByText('SiliconExpert')).toBeInTheDocument();
-    expect(within(roleCards[0]!).getByText('Apr 2025 – Present')).toBeInTheDocument();
+    expect(within(roleCards[0]!).getByText('Feb 2025 – Present')).toBeInTheDocument();
 
     expect(within(roleCards[1]!).getByText('SiliconExpert')).toBeInTheDocument();
-    expect(within(roleCards[1]!).getByText('Jun 2022 – Mar 2025')).toBeInTheDocument();
+    expect(within(roleCards[1]!).getByText('Jun 2022 – Jan 2025')).toBeInTheDocument();
 
     expect(within(roleCards[2]!).getByText('IDEMIA Egypt')).toBeInTheDocument();
     expect(within(roleCards[2]!).getByText('May 2021 – May 2022')).toBeInTheDocument();
@@ -53,6 +53,7 @@ describe('ExperienceSection', () => {
       expect(within(lists[1]!).getAllByRole('listitem').length).toBeGreaterThanOrEqual(3);
     }
 
+    expect(screen.getByRole('button', { name: 'Redraw all' })).toBeInTheDocument();
     expect(container.querySelector('svg')).toBeNull();
     expect(container.querySelector('img')).toBeNull();
   });

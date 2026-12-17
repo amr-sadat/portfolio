@@ -9,31 +9,46 @@ export interface HeroSectionProps {
 export function HeroSection({ hero, hasCvPdf }: HeroSectionProps) {
   return (
     <section className={styles.hero} aria-labelledby="hero-heading">
-      <h1 id="hero-heading" className={styles.name}>
-        {hero.name}
-      </h1>
-      <p className={styles.role}>{hero.role}</p>
-      <div className={styles.rule} aria-hidden="true" />
-      <div className={styles.subgrid}>
-        <div className={styles.lead}>
-          <p className={styles.thesis}>{hero.thesis}</p>
-          <div className={styles.actions}>
-            <a href={hero.primaryCta.href} className={styles.primaryCta}>
-              {hero.primaryCta.label}
-            </a>
-            {hasCvPdf ? (
+      <div className={styles.topRow}>
+        <div className={styles.identity}>
+          <h1 id="hero-heading" className={styles.name}>
+            {hero.name}
+          </h1>
+          <svg className={styles.underline} viewBox="0 0 400 20" fill="none" aria-hidden="true">
+            <path
+              className={styles.underlineStroke}
+              d="M 4 12 C 85 7, 178 14, 274 9 C 330 6, 368 11, 396 7"
+              stroke="var(--color-accent-fill)"
+              strokeWidth="4.2"
+              strokeLinecap="round"
+            />
+            <path
+              d="M 20 16 C 120 13, 240 17, 355 13"
+              stroke="var(--color-accent-fill)"
+              strokeOpacity="0.28"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
+          </svg>
+          <p className={styles.role}>
+            <span>{hero.role}</span>
+            <span className={styles.tenureSep} aria-hidden="true">
+              ·
+            </span>
+            <span className={styles.tenureBadge}>7+ years</span>
+          </p>
+          {hasCvPdf ? (
+            <div className={styles.actions}>
               <a href={hero.cvCta.href} className={styles.secondaryCta}>
                 {hero.cvCta.label}
               </a>
-            ) : null}
-          </div>
+            </div>
+          ) : null}
         </div>
-        <div className={styles.meta}>
-          <p className={styles.capabilities}>{hero.capabilityStrip}</p>
-          <p className={styles.availability}>
-            <span className={styles.statusDot} aria-hidden="true" />
-            <span>{hero.availability}</span>
-          </p>
+
+        <div className={styles.summaryColumn}>
+          <p className={styles.summaryLabel}>Summary</p>
+          <p className={styles.thesis}>{hero.thesis}</p>
         </div>
       </div>
     </section>

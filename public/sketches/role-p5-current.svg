@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" fill="none">
+  <defs>
+    <pattern id="p" width="6" height="6" patternTransform="rotate(42 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#27272a" stroke-width="1.15" stroke-opacity="0.56"/>
+    </pattern>
+    <pattern id="c" width="6" height="6" patternTransform="rotate(42 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#2554e8" stroke-width="1.2" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <path d="M10 10C140 7 280 9 410 9 413 118 412 228 411 330 276 333 140 332 12 331 8 226 10 116 10 10Z" stroke="#2554e8" stroke-width="1.8"/>
+  <path d="M28 28h138v21H28ZM298 142h62v116h-62Z" fill="url(#c)" stroke="#2554e8" stroke-width="1.25"/>
+  <path d="M28 64h174v44H28ZM218 63h174v45H218ZM28 124h364v144H28Z" stroke="#27272a" stroke-width="1.25"/>
+  <path d="M52 214h60v44H52ZM134 168h60v90h-60ZM216 190h60v68h-60Z" fill="url(#p)" stroke="#27272a" stroke-width="1.2"/>
+  <path d="M29 292h331M29 310h211" stroke="#27272a" stroke-width="2.2" stroke-dasharray="6 5"/>
+</svg>
